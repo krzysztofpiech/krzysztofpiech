@@ -1,16 +1,30 @@
-## Hi there 👋
+# Krzysztof Piech
 
-<!--
-**krzysztofpiech/krzysztofpiech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor of Economics at Lazarski University, Poland.
 
-Here are some ideas to get you started:
+My research brings together macroeconomic modelling, financial markets, technological innovation, and the economics of blockchain and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+
+- **Macroeconomics and financial crises** — economic forecasting, early-warning indicators and institutional risk.
+- **Bitcoin and digital finance** — cryptocurrency market cycles, market structure, financial innovation and regulation.
+- **Blockchain economics** — tokenisation, decentralised systems and their economic implications.
+- **AI-assisted research and data science** — reproducible quantitative analysis, independent validation and computational research workflows.
+
+## Current research
+
+I am exploring the evolution of Bitcoin market cycles and the implications of digital technologies for financial markets and economic institutions. My work combines economic theory, empirical analysis and computational methods.
+
+## Publications and academic profiles
+
+- [Google Scholar](https://scholar.google.pl/citations?user=DviR2HUAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0001-8120-3675)
+- [Lazarski University — academic profile](https://www.lazarski.pl/pl/nowy-biogram/17971)
+
+## Commentary and professional links
+
+- [Substack — economic and digital finance research](https://kpiech.substack.com/)
+- [LinkedIn](https://www.linkedin.com/in/kpiech)
+- [X](https://twitter.com/krzysztof_piech)
+
+Based in Gdańsk, Poland.
